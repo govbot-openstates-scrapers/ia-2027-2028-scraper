@@ -18,5 +18,15 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2027-01-01": {
+    "warning_count": 1,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "13:31:00 WARNING openstates: All Bills page returned General Assembly 91 when 92 was requested; skipping introduced bills."
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
